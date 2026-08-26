@@ -16,15 +16,15 @@ title: "Research"
 
 ### Peer-Reviewed Publications
 
-**Hardt, M.** and Nettleton, D. (2025) A hierarchical approach to modeling golf hole scores with Hardy distributions. *JQAS*, 21(2), 91-115. DOI: [10.1515/jqas-2024-0036](https://www.doi.org/10.1515/jqas-2024-0036).
+**Hardt, M.**, Basulto-Elias, G., Hofmann, H., Hallmark, S., Sharma, A., Dawson, J.D., Rizzo, M., and Chang, J.H. (2026) Turns and downturns in aging drivers. *Transportation Research Interdisciplinary Perspectives*, 39 (September 2026), Article 102214. DOI: [10.1016/j.trip.2026.102214](https://doi.org/10.1016/j.trip.2026.102214).
+
+**Hardt, M.** and Nettleton, D. (2025) A hierarchical approach to modeling golf hole scores with Hardy distributions. *Journal of Quantitative Analysis in Sports*, 21(2), 91-115. DOI: [10.1515/jqas-2024-0036](https://www.doi.org/10.1515/jqas-2024-0036).
 
 Butler, S., Hamanaka, M., and **Hardt, M.** (2019). Graphs with at most two trees in a forest-building process. *Involve*, 12(4), 659-670. DOI: [10.2140/involve.2019.12.659](https://www.doi.org/10.2140/involve.2019.12.659).
 
 ### Submitted Manuscripts
 
 **Hardt, M.**, Hofmann, H., and Basulto-Elias, G. DrivePlotR: linked plot maps for multivariate high resolution spatio-temporal data. Submitted to the *R Journal*.
-
-**Hardt, M.**, Basulto-Elias, G., Hofmann, H., Hallmark, S., Sharma, A., Dawson, J., Rizzo, M., and Chang, J.H. Turns and downturns in aging drivers. Under review at *Transportation Research Interdisciplinary Perspectives.* 
 
 Basulto-Elias, G., Hallmark, S., **Hardt, M.**, Chang, J.H., Dawson, J., Sharma, A., and Rizzo, M. Cognitive status and speed control in older drivers. Submitted to the *Journal of the American Geriatrics Society*.
 
