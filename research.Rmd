@@ -16,6 +16,8 @@ title: "Research"
 
 ### Peer-Reviewed Publications
 
+Basulto-Elias, G., Hallmark, S., **Hardt, M.**, Chang, J.H., Dawson, J., Sharma, A., and Rizzo, M. Cognitive status and speed control in older drivers. (2027) Transportation Research Part F: Traffic Psychology and Behaviour. 125 (February 2027), Article 103895. DOI: [10.1016/j.trf.2026.103895](https://doi.org/10.1016/j.trf.2026.103895).
+
 **Hardt, M.**, Basulto-Elias, G., Hofmann, H., Hallmark, S., Sharma, A., Dawson, J.D., Rizzo, M., and Chang, J.H. (2026) Turns and downturns in aging drivers. *Transportation Research Interdisciplinary Perspectives*, 39 (September 2026), Article 102214. DOI: [10.1016/j.trip.2026.102214](https://doi.org/10.1016/j.trip.2026.102214).
 
 **Hardt, M.** and Nettleton, D. (2025) A hierarchical approach to modeling golf hole scores with Hardy distributions. *Journal of Quantitative Analysis in Sports*, 21(2), 91-115. DOI: [10.1515/jqas-2024-0036](https://www.doi.org/10.1515/jqas-2024-0036).
@@ -24,9 +26,7 @@ Butler, S., Hamanaka, M., and **Hardt, M.** (2019). Graphs with at most two tree
 
 ### Submitted Manuscripts
 
-**Hardt, M.**, Hofmann, H., and Basulto-Elias, G. DrivePlotR: linked plot maps for multivariate high resolution spatio-temporal data. Submitted to the *R Journal*.
-
-Basulto-Elias, G., Hallmark, S., **Hardt, M.**, Chang, J.H., Dawson, J., Sharma, A., and Rizzo, M. Cognitive status and speed control in older drivers. Submitted to the *Journal of the American Geriatrics Society*.
+**Hardt, M.**, Hofmann, H., and Basulto-Elias, G. DrivePlotR: linked plot maps for multivariate high resolution spatio-temporal data. Under review at the *R Journal*.
 
 ### Technical Report
 
@@ -44,7 +44,11 @@ Basulto-Elias, G. and **Hardt, M.** (2025). Work Zone Performance Metrics Analys
 
 ### Conference Presentations
 
+#### Talks
+
 **Hardt, M.**, Hofmann, H., and Basulto-Elias, G. (2026) DrivePlotR: shareable linked plot maps for multivariate high resolution spatio-temporal data. Presentation at the Joint Statistical Meetings, Boston, MA, August 6.
+
+#### Poster Presentations
 
 Venkatasubramanian, G. and **Hardt, M.** (co-presenters) (2026) Optimal Sequential Decision Making in Cooperative Games. Poster presentation at the Iowa Chapter of the American Statistical Association (ASA) Annual Meeting, Ames, IA, February 27.
 
