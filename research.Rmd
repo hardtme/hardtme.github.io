@@ -18,7 +18,7 @@ title: "Research"
 
 **Hardt, M.**, Hofmann, H., and Basulto-Elias, G. DrivePlotR: linked plot maps for multivariate high resolution spatio-temporal data. Accepted for publication in the *R Journal*.
 
-Basulto-Elias, G., Hallmark, S., **Hardt, M.**, Chang, J.H., Dawson, J., Sharma, A., and Rizzo, M. Cognitive status and speed control in older drivers. (2027) Transportation Research Part F: Traffic Psychology and Behaviour. 125 (February 2027), Article 103895. DOI: [10.1016/j.trf.2026.103895](https://doi.org/10.1016/j.trf.2026.103895).
+Basulto-Elias, G., Hallmark, S., **Hardt, M.**, Chang, J.H., Dawson, J., Sharma, A., and Rizzo, M. Cognitive status and speed control in older drivers. (2027) *Transportation Research Part F: Traffic Psychology and Behaviour*, 125 (February 2027), Article 103895. DOI: [10.1016/j.trf.2026.103895](https://doi.org/10.1016/j.trf.2026.103895).
 
 **Hardt, M.**, Basulto-Elias, G., Hofmann, H., Hallmark, S., Sharma, A., Dawson, J.D., Rizzo, M., and Chang, J.H. (2026) Turns and downturns in aging drivers. *Transportation Research Interdisciplinary Perspectives*, 39 (September 2026), Article 102214. DOI: [10.1016/j.trip.2026.102214](https://doi.org/10.1016/j.trip.2026.102214).
 
