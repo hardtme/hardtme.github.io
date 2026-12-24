@@ -4,15 +4,15 @@ title: "Marie E. Hardt"
 
 ### About Me
 
-I'm a Ph.D. candidate in Statistics at Iowa State University. My current research focuses on creating statistical tools to process, visualize, and analyze large-scale spatio-temporal transportation data. I also have experience in creating new statistical methods for analyzing golf hole scores and building predictive models for agricultural data. I'm enthusiastic about collaborating with interdisciplinary teams to deliver data-driven insights and power decision-making!
+I recently completed my Ph.D. in Statistics at Iowa State University. My research focused on creating statistical tools to process, visualize, and analyze large-scale spatio-temporal transportation data. I also have experience in creating new statistical methods for analyzing golf hole scores and building predictive models for agricultural data. I'm enthusiastic about collaborating with interdisciplinary teams to deliver data-driven insights and power decision-making!
 
 ### Education
 
 Iowa State University, Ames, Iowa, USA
 
-* Ph.D. in Statistics, Spring 2023-present (expected Fall 2026).
+* Ph.D. in Statistics, Spring 2023-Fall 2026.
   - Co-major professors: Dr. Heike Hofmann, Dr. Alicia Carriquiry, and Dr. Shauna Hallmark.
-  - Dissertation (in-progress): Statistical tools for large-scale spatio-temporal transportation data.
+  - Dissertation: Statistical tools for large-scale spatio-temporal transportation data.
 
 * M.Sc. in Statistics, Fall 2020-Fall 2022.
   - Major progressor: Dr. Dan Nettleton.
