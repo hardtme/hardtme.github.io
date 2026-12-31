@@ -1,6 +1,10 @@
 ---
-title: "Industry Experiences"
+title: "Work Experiences"
 ---
+
+### Data Science
+
+#### Safety Data Scientist, Iowa Department of Transportation (fall 2026 to present).
 
 ### Statistical Consulting
 
